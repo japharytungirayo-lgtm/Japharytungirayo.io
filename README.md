@@ -1,1 +1,0 @@
-# Japharytungirayo.io
